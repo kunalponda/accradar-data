@@ -1,7 +1,7 @@
 {
  "v": 3,
- "savedAt": "2026-11-30T14:37:17.810Z",
- "buildVer": "7.5",
+ "savedAt": "2026-12-01T14:59:09.123Z",
+ "buildVer": "7.6",
  "months": {
   "2025-07": {
    "hash": "80cedbe9-19nli",
@@ -87,9 +87,14 @@
    "hash": "f037580e-2549o",
    "days": 19,
    "bytes": 1597435
+  },
+  "2026-12": {
+   "hash": "3a48bcae-3qy3",
+   "days": 1,
+   "bytes": 78529
   }
  },
  "firstDate": "2025-07-14",
- "lastDate": "2026-11-30",
- "sessions": 341
+ "lastDate": "2026-12-01",
+ "sessions": 342
 }
